@@ -1,0 +1,18 @@
+# 忽略编译生成的文件夹
+build/
+bin/
+lib/
+
+# 忽略 VS Code 配置（可选，建议忽略）
+.vscode/
+
+# 忽略可执行文件和中间文件
+*.exe
+*.dll
+*.obj
+*.o
+*.a
+
+# 忽略系统产生的垃圾
+.DS_Store
+thumbs.db
