@@ -8,7 +8,7 @@
 using namespace std;
 
 // 🔴 1. 在这里填入你的 Cookie
-const string MY_COOKIE = "cms_token=ed1c6aa91aa540bca663a43d2526ace2; JSESSIONID=CCAE8F0F89EE31CA095BD0DA13BB944D; cms_accessToken=e31f658674f8448b81e8c8e450943aee; cms_refreshToken=6e85dee919a7490791f34d316eb134eb";
+const string MY_COOKIE = "这里填入你的 Cookie";
 
 // 🔴 2. 在这里粘贴你的 PotPlayer 绝对路径！
 // 注意：
